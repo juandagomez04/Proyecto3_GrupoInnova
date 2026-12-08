@@ -23,13 +23,14 @@ Clasificación multiclase del **tipo de delito** (`delito_cod`) a partir de esta
 │       └── grafico_correlacion.png
 ├── docs/
 │   └── Enunciado_Proyecto3_Mineria_de_Datos.pdf
-├── data/                              # Datos locales (ignorados por git)
+├── data/
+│   └── data_process.csv               # Dataset procesado (Workshop 4)
 ├── requirements.txt
 └── README.md
 ```
 
 ## Datos
-El notebook descarga el dataset directamente desde:
+El dataset está en `data/data_process.csv`. El notebook también puede descargarlo desde:
 `https://raw.githubusercontent.com/JohnArayaE/lab4-mineria-datos/main/data_process.csv`
 
 ## Cómo ejecutar

@@ -8,9 +8,6 @@ env/
 # Jupyter
 .ipynb_checkpoints/
 
-# Datos locales (el dataset se carga desde URL)
-data/*
-!data/.gitkeep
 
 # Sistema / editores
 .DS_Store
